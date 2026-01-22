@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Splatt-Web Projects | Case Studies</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <meta
+      name="description"
+      content="Explore Splatt-Web projects and visual previews of bold, high-performance websites."
+    />
+    <meta property="og:title" content="Splatt-Web Projects" />
+    <meta
+      property="og:description"
+      content="A curated selection of web builds with immersive previews." />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.splattweb.com/projects.html"
+    />
+    
+    <meta
+      property="og:image"
+      content="https://www.splattweb.com/splattweb-share.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Splatt-Web banner" />
+    <meta
+      property="og:image:secure_url"
+      content="https://www.splattweb.com/splattweb-share.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image"
+      content="https://www.splattweb.com/splattweb-logo-square.png"
+    />
+    <meta property="og:image:width" content="1080" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="Splatt-Web logo" />
+    <meta
+      property="og:image:secure_url"
+      content="https://www.splattweb.com/splattweb-logo-square.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Splatt-Web Projects" />
+    <meta
+      name="twitter:description"
+      content="A curated selection of web builds with immersive previews."
+    />
+    <meta name="twitter:image" content="https://www.splattweb.com/splattweb-share.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <img class="brand-logo" src="download.png" alt="Splatt-Web logo" />
+          </span>
+          <div class="brand-text">
+            <span class="brand-name">Splatt-Web</span>
+            <span class="brand-tagline">Web Designed For You</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="projects.html">Projects</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="developer.html">Developer</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          Menu
+        </button>
+        <a class="cta-button" href="contact.html">Start a project</a>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile">
+      <div class="container mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="developer.html">Developer</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section projects-page">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">Selected projects</p>
+            <h2>Tap a project to open the live-style preview.</h2>
+            <p>
+              Each card opens a mini site preview so clients can see multiple
+              looks and layouts before committing.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card reveal" data-modal="modal-skit">
+              <div class="project-meta">
+                <span class="project-tag">Live</span>
+                <span>IT Services</span>
+              </div>
+              <h3>SK-IT Services</h3>
+              <p>
+                Modernized the service offering with a crisp layout, clear
+                navigation, and conversion-focused sections.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <button class="project-link" type="button">Open preview</button>
+            </article>
+            <article class="project-card reveal" data-modal="modal-global-logistics">
+              <div class="project-meta">
+                <span class="project-tag">Preview</span>
+                <span>Logistics</span>
+              </div>
+              <h3>Global Logistics</h3>
+              <p>
+                Dark-mode logistics brand experience with bold neon accents,
+                tracking flow, and conversion-ready quote requests.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+              <button class="project-link" type="button">Open preview</button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="modal-skit" aria-hidden="true">
+      <div class="modal-overlay" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true">
+        <button class="modal-close" data-close type="button">Close</button>
+        <div class="modal-header">
+          <div class="modal-title">
+            <h3>SK-IT Services</h3>
+            <span class="modal-status">Service provider site</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://sk-itservices.co.za/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View live site
+          </a>
+        </div>
+        <iframe
+          class="modal-preview"
+          title="SK-IT Services preview"
+          src="https://sk-itservices.co.za/"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-global-logistics" aria-hidden="true">
+      <div class="modal-overlay" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true">
+        <button class="modal-close" data-close type="button">Close</button>
+        <div class="modal-header">
+          <div class="modal-title">
+            <h3>Global Logistics</h3>
+            <span class="modal-status">Logistics partner site</span>
+          </div>
+          <a
+            class="project-link"
+            href="global-logistics/index.html"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View live site
+          </a>
+        </div>
+        <iframe
+          class="modal-preview"
+          title="Global Logistics preview"
+          src="global-logistics/index.html"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
+
+
+
+

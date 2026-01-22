@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logistica Services | Freight, Warehousing, Fulfillment</title>
+    <meta
+      name="description"
+      content="Explore Logistica services including linehaul freight, warehousing, fulfillment, and last-mile delivery."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Logistica" />
+    <meta property="og:title" content="Logistica Services" />
+    <meta
+      property="og:description"
+      content="Freight, warehousing, and fulfillment services built around accountable delivery windows."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.splattweb.com/logistica/services.html" />
+    <meta property="og:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Logistica Services" />
+    <meta
+      name="twitter:description"
+      content="Freight, warehousing, and fulfillment services built around accountable delivery windows."
+    />
+    <meta name="twitter:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              neon: {
+                DEFAULT: "#42ff55",
+                soft: "rgba(66, 255, 85, 0.18)",
+              },
+              ink: {
+                DEFAULT: "#050705",
+                soft: "#0b120b",
+              },
+            },
+            boxShadow: {
+              glow: "0 0 30px rgba(66, 255, 85, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="text-white">
+    <header class="sticky top-0 z-50 bg-ink/90 backdrop-blur">
+      <div class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/logistica-logo.svg" alt="Logistica logo" class="h-10" />
+        </a>
+        <nav class="hidden items-center gap-8 text-xs uppercase tracking-[0.2em] text-white/70 md:flex">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="contact.html"
+            class="hidden rounded-full bg-neon px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow md:inline-flex"
+            >Get a quote</a
+          >
+          <button
+            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neon/40 text-neon md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-menu-toggle
+          >
+            <span class="sr-only">Toggle menu</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+              <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-white/10 bg-ink/95 px-6 py-4 md:hidden" data-mobile-menu>
+        <div class="flex flex-col gap-4 text-xs uppercase tracking-[0.2em] text-white/70">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto w-full max-w-6xl px-6 pb-12 pt-16">
+        <div class="fade-up">
+          <p class="inline-flex items-center rounded-full border border-neon/40 px-4 py-2 text-xs uppercase tracking-[0.2em] text-white/70">
+            Services
+          </p>
+          <h1 class="mt-6 text-4xl font-semibold md:text-5xl">Logistics services that scale with your business.</h1>
+          <p class="mt-4 text-lg text-white/70">
+            Choose a dedicated lane program or a full-suite logistics partnership. Each service includes live tracking, SLA-backed ETAs, and performance reporting.
+          </p>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16">
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Linehaul freight</h3>
+            <p class="mt-3 text-white/70">
+              Multi-stop trunk routes with controlled handoffs, lane optimization, and temperature monitoring where required.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Request a lane plan</a>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Warehousing</h3>
+            <p class="mt-3 text-white/70">
+              Secure storage, inventory visibility, and flexible pick-pack workflows across strategic regional hubs.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Book storage space</a>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Last-mile delivery</h3>
+            <p class="mt-3 text-white/70">
+              Same-day metro delivery and proof-of-delivery capture for retail, ecommerce, and B2B shipments.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Launch last-mile</a>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Returns management</h3>
+            <p class="mt-3 text-white/70">
+              Centralized returns, inspections, and reverse logistics to reduce loss and improve customer recovery.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Optimize returns</a>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Cold-chain logistics</h3>
+            <p class="mt-3 text-white/70">
+              Temperature-controlled warehousing and freight with full compliance reporting and sealed handoffs.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Secure compliance</a>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h3 class="text-xl font-semibold">Dedicated fleet</h3>
+            <p class="mt-3 text-white/70">
+              Reserved vehicles and drivers for consistent brand delivery and predictable capacity planning.
+            </p>
+            <a class="mt-4 inline-flex text-xs uppercase tracking-[0.2em] text-neon" href="contact.html">Reserve capacity</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-20">
+        <div class="rounded-3xl border border-neon/20 bg-ink/70 p-10">
+          <div class="grid gap-8 md:grid-cols-2">
+            <div>
+              <h2 class="text-2xl font-semibold">Not sure what you need?</h2>
+              <p class="mt-4 text-white/70">
+                Our solutions team will review your current lanes, volumes, and service levels to recommend the right mix of freight, warehousing, and last-mile services.
+              </p>
+            </div>
+            <div class="flex flex-col gap-4">
+              <a class="rounded-full bg-neon px-6 py-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow" href="contact.html">Book a consultation</a>
+              <a class="rounded-full border border-neon/40 px-6 py-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-neon" href="about.html">Learn about Logistica</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-ink/90">
+      <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="text-white">Logistica</p>
+          <p class="mt-1 text-white/60">Precision freight, warehousing, and last-mile delivery.</p>
+        </div>
+        <div class="flex flex-col gap-2 text-xs uppercase tracking-[0.2em]">
+          <a class="hover:text-neon" href="contact.html">Get a quote</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+        </div>
+        <p class="text-xs text-white/40">Concept website designed by SplattWeb</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="120" viewBox="0 0 460 120">
+  <rect width="460" height="120" fill="none"/>
+  <g fill="none" stroke="#42ff55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 74 L36 24 L78 24" />
+    <path d="M36 74 L78 74" />
+    <path d="M96 54 C130 18, 178 18, 214 54" />
+    <circle cx="96" cy="54" r="6" fill="#42ff55"/>
+    <circle cx="214" cy="54" r="6" fill="#42ff55"/>
+  </g>
+  <g fill="#f3fff3" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="42" font-weight="700">
+    <text x="128" y="84" letter-spacing="2">Logistica</text>
+  </g>
+</svg>

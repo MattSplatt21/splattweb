@@ -1,0 +1,660 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Logistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow"></div>
+    <header class="site-header">
+      <div class="container nav-row">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 2.5l7.5 4.3v10.4L12 21.5l-7.5-4.3V6.8L12 2.5z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M8.5 8.2l7 0M8.5 12l7 0M8.5 15.8l7 0"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <span class="brand-name">Global<span>Logistics</span></span>
+        </div>
+        <nav class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#track">Track</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#about">About</a>
+        </nav>
+        <button class="btn btn-primary" type="button" id="btn-get-quote">Get Quote</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-tag">Trusted by 10,000+ Businesses Worldwide</div>
+          <h1>
+            Global Logistics Solutions<br />
+            <span>Seamless Shipping, Reliable Delivery</span>
+          </h1>
+          <p>
+            Your trusted partner for international freight, cold chain logistics,
+            and end-to-end supply chain management. We move your world with
+            precision and care.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="btn-get-started">
+              Get Started
+              <span class="btn-icon">&#8594;</span>
+            </button>
+            <button class="btn btn-ghost" type="button" id="btn-track-package">
+              <span class="icon-circle">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M10.5 8.5l6 3.5-6 3.5z" fill="currentColor" />
+                </svg>
+              </span>
+              Track Package
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-value">150+</div>
+              <div class="stat-label">Countries Served</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">99.8%</div>
+              <div class="stat-label">On-Time Delivery</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">50K+</div>
+              <div class="stat-label">Daily Shipments</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">24/7</div>
+              <div class="stat-label">Customer Support</div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-icon truck">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path
+              d="M10 16h27v20h9.5L52 25h6v11h-4.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <circle cx="20" cy="44" r="5" fill="none" stroke="currentColor" stroke-width="3" />
+            <circle cx="46" cy="44" r="5" fill="none" stroke="currentColor" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="floating-icon cube">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path
+              d="M32 10l18 10v24L32 54 14 44V20z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            />
+            <path d="M32 10v44M14 20l18 10 18-10" fill="none" stroke="currentColor" stroke-width="3" />
+          </svg>
+        </div>
+      </section>
+
+      <section id="services" class="services section">
+        <div class="container">
+          <h2>Our <span>Services</span></h2>
+          <p class="section-lead">
+            Comprehensive logistics solutions tailored to your business needs,
+            from international freight to specialized cold chain management.
+          </p>
+          <div class="card-grid">
+            <article class="service-card">
+              <div class="service-media media-one">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 3l8 5-8 5-8-5 8-5z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                    <path d="M4 13l8 5 8-5" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-body">
+                <h3>International Shipping</h3>
+                <p>
+                  Fast and secure global freight services with real-time tracking
+                  across air, ocean, and ground transportation.
+                </p>
+                <div class="pill-row">
+                  <span>Air Freight</span>
+                  <span>Ocean Freight</span>
+                  <span>Ground Transport</span>
+                  <span>Customs Clearance</span>
+                </div>
+              </div>
+            </article>
+            <article class="service-card">
+              <div class="service-media media-two">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                    <path
+                      d="M8 6a4 4 0 0 1 8 0v9a4 4 0 1 1-8 0z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-body">
+                <h3>Cold Chain Logistics</h3>
+                <p>
+                  Temperature-controlled transportation for pharmaceuticals, food,
+                  and sensitive cargo with 24/7 monitoring.
+                </p>
+                <div class="pill-row">
+                  <span>Temperature Control</span>
+                  <span>Real-time Monitoring</span>
+                  <span>Compliance Certified</span>
+                  <span>Emergency Response</span>
+                </div>
+              </div>
+            </article>
+            <article class="service-card">
+              <div class="service-media media-three">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 17h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                    <rect x="4" y="6" width="13" height="8" fill="none" stroke="currentColor" stroke-width="1.6" />
+                    <path d="M17 10h3l2 2v5h-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-body">
+                <h3>Fleet Management</h3>
+                <p>
+                  Advanced fleet tracking and optimization solutions to maximize
+                  efficiency and reduce operational costs.
+                </p>
+                <div class="pill-row">
+                  <span>GPS Tracking</span>
+                  <span>Route Optimization</span>
+                  <span>Fuel Management</span>
+                  <span>Driver Analytics</span>
+                </div>
+              </div>
+            </article>
+            <article class="service-card">
+              <div class="service-media media-four">
+                <div class="icon-box">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9h16v10H4z" fill="none" stroke="currentColor" stroke-width="1.6" />
+                    <path d="M7 6h10v3H7z" fill="none" stroke="currentColor" stroke-width="1.6" />
+                    <path d="M8 13h4M8 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-body">
+                <h3>Warehouse Management</h3>
+                <p>
+                  State-of-the-art warehousing facilities with inventory management
+                  and distribution services worldwide.
+                </p>
+                <div class="pill-row">
+                  <span>Inventory Control</span>
+                  <span>Order Fulfillment</span>
+                  <span>Cross-docking</span>
+                  <span>Security Systems</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="track" class="tracking section">
+        <div class="container">
+          <h2>Track Your <span>Shipment</span></h2>
+          <p class="section-lead">
+            Real-time tracking for complete visibility of your cargo's journey
+            across the globe.
+          </p>
+          <div class="tracking-box">
+            <input
+              type="text"
+              id="tracking-input"
+              placeholder="Enter tracking number (e.g., LGS123456789)"
+            />
+            <button class="btn btn-primary" type="button" id="btn-track-submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6" />
+                <path d="M16.5 16.5l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              Track
+            </button>
+          </div>
+          <div class="tracking-hint">Try sample: LGS123456789 or LGS987654321</div>
+          <div class="inline-message" id="tracking-message" aria-live="polite"></div>
+          <div class="tracking-results" id="tracking-results" aria-live="polite">
+            <div class="tracking-summary">
+              <div class="summary-header">
+                <div class="summary-title">
+                  <span class="summary-icon">&#9673;</span>
+                  <span id="tracking-id">LGS123456789</span>
+                </div>
+                <span class="summary-status" id="tracking-status">In Transit</span>
+              </div>
+              <div class="progress-row">
+                <span>Progress</span>
+                <span id="tracking-progress-label">65%</span>
+              </div>
+              <div class="progress-track">
+                <span class="progress-bar" id="tracking-progress"></span>
+              </div>
+              <div class="summary-grid">
+                <div>
+                  <div class="summary-label">Origin</div>
+                  <div class="summary-value" id="tracking-origin">Shanghai, China</div>
+                </div>
+                <div>
+                  <div class="summary-label">Destination</div>
+                  <div class="summary-value" id="tracking-destination">Los Angeles, USA</div>
+                </div>
+                <div>
+                  <div class="summary-label">Estimated Delivery</div>
+                  <div class="summary-value" id="tracking-eta">2025-08-15</div>
+                </div>
+                <div>
+                  <div class="summary-label">Current Location</div>
+                  <div class="summary-value" id="tracking-location">Pacific Ocean - En Route</div>
+                </div>
+              </div>
+            </div>
+            <div class="tracking-history">
+              <h4>Tracking History</h4>
+              <div class="history-list" id="tracking-history"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="network section">
+        <div class="container network-grid">
+          <div class="network-card media-network">
+            <div class="network-badge">
+              <span class="network-value">150+ Countries</span>
+              <span class="network-label">Connected worldwide</span>
+            </div>
+          </div>
+          <div class="network-content">
+            <h2>Our Global Network</h2>
+            <p>
+              Connected across 150+ countries with strategic hubs on every
+              continent, ensuring your cargo reaches its destination efficiently
+              and reliably.
+            </p>
+            <div class="network-list">
+              <span>North America</span>
+              <span>Europe</span>
+              <span>Asia Pacific</span>
+              <span>Middle East &amp; Africa</span>
+              <span>Latin America</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tech section">
+        <div class="container tech-grid">
+          <div class="tech-content">
+            <div class="tech-header">
+              <div class="icon-box small">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 9h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M9 5h6M9 19h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h2>Advanced Technology Platform</h2>
+                <p>
+                  Our proprietary tracking and management system provides real-time
+                  visibility and control over your entire supply chain.
+                </p>
+              </div>
+            </div>
+            <div class="tech-grid-list">
+              <div class="tech-pill">AI-powered route optimization</div>
+              <div class="tech-pill">Real-time GPS tracking</div>
+              <div class="tech-pill">Predictive analytics</div>
+              <div class="tech-pill">IoT sensor integration</div>
+              <div class="tech-pill">Automated customs documentation</div>
+              <div class="tech-pill">24/7 dashboard access</div>
+            </div>
+          </div>
+          <div class="tech-media">
+            <div class="tech-stat uptime">
+              <div class="tech-stat-value">99.9%</div>
+              <div class="tech-stat-label">Platform Uptime</div>
+            </div>
+            <div class="tech-stat response">
+              <div class="tech-stat-value">&lt;2min</div>
+              <div class="tech-stat-label">Avg Response Time</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing section">
+        <div class="container">
+          <h2>Get a <span>Custom Quote</span></h2>
+          <p class="section-lead">
+            Tell us about your shipping needs and we'll provide a tailored
+            solution with competitive pricing.
+          </p>
+          <div class="pricing-layout">
+            <div>
+              <h3>Our Pricing Plans</h3>
+              <div class="pricing-card accent">
+                <div class="plan-title">Express Air</div>
+                <div class="plan-price">Starting at $299</div>
+                <div class="plan-sub">1-3 Business Days</div>
+                <ul>
+                  <li>Priority handling</li>
+                  <li>Real-time tracking</li>
+                  <li>Insurance included</li>
+                  <li>Door-to-door service</li>
+                  <li>24/7 support</li>
+                </ul>
+              </div>
+              <div class="pricing-card">
+                <div class="plan-badge">Most Popular</div>
+                <div class="plan-title">Standard Ocean</div>
+                <div class="plan-price">Starting at $149</div>
+                <div class="plan-sub">15-30 Business Days</div>
+                <ul>
+                  <li>Cost-effective shipping</li>
+                  <li>Container options</li>
+                  <li>Customs clearance</li>
+                  <li>Port-to-port service</li>
+                  <li>Insurance available</li>
+                </ul>
+              </div>
+              <div class="pricing-card accent">
+                <div class="plan-title">Cold Chain Premium</div>
+                <div class="plan-price">Custom Quote</div>
+                <div class="plan-sub">Variable</div>
+                <ul>
+                  <li>Temperature controlled</li>
+                  <li>Pharmaceutical grade</li>
+                  <li>Compliance certified</li>
+                  <li>Real-time monitoring</li>
+                  <li>Emergency protocols</li>
+                </ul>
+              </div>
+            </div>
+            <div>
+              <h3>Request a Quote</h3>
+              <div class="form-card">
+                <label>
+                  Full Name *
+                  <input type="text" placeholder="John Doe" />
+                </label>
+                <label>
+                  Email *
+                  <input type="email" placeholder="john@company.com" />
+                </label>
+                <label>
+                  Phone
+                  <input type="tel" placeholder="+1 (555) 123-4567" />
+                </label>
+                <label>
+                  Company
+                  <input type="text" placeholder="Your Company Inc." />
+                </label>
+                <label>
+                  Service Type *
+                  <select>
+                    <option>Select a service</option>
+                    <option>International Shipping</option>
+                    <option>Cold Chain Logistics</option>
+                    <option>Fleet Management</option>
+                    <option>Warehouse Management</option>
+                  </select>
+                </label>
+                <label>
+                  Message
+                  <textarea rows="4" placeholder="Tell us about your shipping needs"></textarea>
+                </label>
+                <button class="btn btn-primary full-width" type="button" id="btn-submit-request">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 11l18-8-8 18-2-7-8-3z" fill="currentColor" />
+                  </svg>
+                  Submit Request
+                </button>
+                <div class="inline-message" id="quote-message" aria-live="polite"></div>
+              </div>
+              <div class="contact-card">
+                <h4>Or Contact Us Directly</h4>
+                <div class="contact-row">
+                  <span class="contact-icon">&#9993;</span>
+                  info@globallogistics.com
+                </div>
+                <div class="contact-row">
+                  <span class="contact-icon">&#9742;</span>
+                  +1 (555) 123-4567
+                </div>
+                <div class="contact-row">
+                  <span class="contact-icon">&#9906;</span>
+                  123 Logistics Avenue, Suite 500, Los Angeles, CA 90001
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials section">
+        <div class="container">
+          <h2>What Our <span>Clients Say</span></h2>
+          <p class="section-lead">
+            Don't just take our word for it. Hear from businesses who trust us
+            with their logistics.
+          </p>
+          <div class="card-grid testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-avatar avatar-one"></div>
+              <div class="stars">★★★★★</div>
+              <p>
+                "Their cold chain logistics service is exceptional. We've shipped
+                temperature-sensitive pharmaceuticals across 40+ countries without
+                a single incident. The real-time monitoring gives us complete
+                peace of mind."
+              </p>
+              <div class="client-name">Sarah Mitchell</div>
+              <div class="client-role">Supply Chain Director</div>
+              <div class="client-company">Global Pharma Inc.</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-avatar avatar-two"></div>
+              <div class="stars">★★★★★</div>
+              <p>
+                "Outstanding service! The tracking system is incredibly accurate,
+                and their team handles customs clearance seamlessly. We've reduced
+                our shipping costs by 30% while improving delivery times."
+              </p>
+              <div class="client-name">David Chen</div>
+              <div class="client-role">Operations Manager</div>
+              <div class="client-company">TechCorp International</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-avatar avatar-three"></div>
+              <div class="stars">★★★★★</div>
+              <p>
+                "We love their warehouse management solutions. Inventory accuracy
+                is near perfect, and their distribution network is top-notch.
+                Highly recommended for food logistics."
+              </p>
+              <div class="client-name">Maria Rodriguez</div>
+              <div class="client-role">Logistics Coordinator</div>
+              <div class="client-company">Fresh Foods Export</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container">
+          <h2>Your Global Logistics Partner</h2>
+          <p class="section-lead">
+            With over 20 years of experience in international logistics, we've
+            built a reputation for reliability, innovation, and customer-first
+            service. Our global network spans 150+ countries, supported by
+            cutting-edge technology and a dedicated team of logistics experts.
+          </p>
+          <div class="about-media-grid">
+            <div class="about-media team">
+              <div class="about-media-label">
+                <h4>Our Team</h4>
+                <span>Dedicated logistics experts worldwide</span>
+              </div>
+            </div>
+            <div class="about-media operations">
+              <div class="about-media-label">
+                <h4>Our Operations</h4>
+                <span>State-of-the-art facilities</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="value-card">
+              <div class="icon-box small">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </div>
+              <h4>Reliability</h4>
+              <p>99.8% on-time delivery rate backed by robust tracking systems.</p>
+            </article>
+            <article class="value-card">
+              <div class="icon-box small">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  <path
+                    d="M7 11a5 5 0 1 0 10 0c0-2.8-2.2-5-5-5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                </svg>
+              </div>
+              <h4>Innovation</h4>
+              <p>Cutting-edge technology for seamless logistics management.</p>
+            </article>
+            <article class="value-card">
+              <div class="icon-box small">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 15c2 2 4 3 6 3 4 0 6-3 6-6" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M8 9c2-2 4-3 6-3 3 0 4.5 1.5 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </div>
+              <h4>Sustainability</h4>
+              <p>Eco-friendly practices and carbon-neutral shipping options.</p>
+            </article>
+            <article class="value-card">
+              <div class="icon-box small">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 10a5 5 0 1 1 10 0" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M5 20c2-4 12-4 14 0" fill="none" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </div>
+              <h4>Customer Focus</h4>
+              <p>24/7 dedicated support and personalized solutions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <div class="brand-mark">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2.5l7.5 4.3v10.4L12 21.5l-7.5-4.3V6.8L12 2.5z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M8.5 8.2l7 0M8.5 12l7 0M8.5 15.8l7 0"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <span class="brand-name">Global<span>Logistics</span></span>
+          </div>
+          <p>Your trusted partner for seamless international shipping and logistics solutions.</p>
+          <div class="socials">
+            <span>in</span>
+            <span>f</span>
+            <span>x</span>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>International Shipping</li>
+            <li>Cold Chain Logistics</li>
+            <li>Fleet Management</li>
+            <li>Warehouse Management</li>
+            <li>Customs Clearance</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Our Team</li>
+            <li>Careers</li>
+            <li>News &amp; Blog</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Global Logistics. All rights reserved.</span>
+        <span>Privacy Policy | Terms of Service</span>
+        <span>Made by Splatt-Web</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

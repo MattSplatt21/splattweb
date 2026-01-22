@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logistica | Smart Logistics Network</title>
+    <meta
+      name="description"
+      content="Logistica delivers precision logistics, warehousing, and freight management with live tracking and reliable nationwide coverage."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Logistica" />
+    <meta property="og:title" content="Logistica | Smart Logistics Network" />
+    <meta
+      property="og:description"
+      content="Nationwide logistics and warehousing with real-time visibility and accountable delivery windows."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.splattweb.com/logistica/" />
+    <meta property="og:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Logistica | Smart Logistics Network" />
+    <meta
+      name="twitter:description"
+      content="Nationwide logistics and warehousing with real-time visibility and accountable delivery windows."
+    />
+    <meta name="twitter:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              neon: {
+                DEFAULT: "#42ff55",
+                soft: "rgba(66, 255, 85, 0.18)",
+              },
+              ink: {
+                DEFAULT: "#050705",
+                soft: "#0b120b",
+              },
+            },
+            boxShadow: {
+              glow: "0 0 30px rgba(66, 255, 85, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="text-white">
+    <header class="sticky top-0 z-50 bg-ink/90 backdrop-blur">
+      <div class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/logistica-logo.svg" alt="Logistica logo" class="h-10" />
+        </a>
+        <nav class="hidden items-center gap-8 text-xs uppercase tracking-[0.2em] text-white/70 md:flex">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="contact.html"
+            class="hidden rounded-full bg-neon px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow md:inline-flex"
+            >Get a quote</a
+          >
+          <button
+            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neon/40 text-neon md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-menu-toggle
+          >
+            <span class="sr-only">Toggle menu</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+              <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-white/10 bg-ink/95 px-6 py-4 md:hidden" data-mobile-menu>
+        <div class="flex flex-col gap-4 text-xs uppercase tracking-[0.2em] text-white/70">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-6 pb-12 pt-16 md:grid-cols-2">
+        <div class="fade-up">
+          <p class="inline-flex items-center rounded-full border border-neon/40 px-4 py-2 text-xs uppercase tracking-[0.2em] text-white/70">
+            Nationwide logistics network
+          </p>
+          <h1 class="mt-6 text-4xl font-semibold md:text-5xl">
+            Logistics engineered for precision, visibility, and growth.
+          </h1>
+          <p class="mt-4 text-lg text-white/70">
+            Logistica partners with high-growth brands to manage freight, warehousing, and last-mile delivery with live tracking, accountable ETAs, and dedicated support teams.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-4">
+            <a
+              href="contact.html"
+              class="rounded-full bg-neon px-6 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow"
+              >Get a quote</a
+            >
+            <a
+              href="services.html"
+              class="rounded-full border border-neon/40 px-6 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-neon"
+              >Explore services</a
+            >
+          </div>
+        </div>
+        <div class="fade-up fade-delay-2">
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-6 shadow-xl">
+            <h3 class="text-sm uppercase tracking-[0.2em] text-white/70">Control tower</h3>
+            <div class="mt-6 space-y-4 text-sm text-white/70">
+              <div class="flex items-center justify-between">
+                <span>Active routes</span>
+                <strong class="text-white">128</strong>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Fleet availability</span>
+                <strong class="text-white">92%</strong>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Average delay</span>
+                <strong class="text-white">4 min</strong>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Alerts resolved</span>
+                <strong class="text-white">98%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-12">
+        <div class="grid gap-4 md:grid-cols-4">
+          <div class="rounded-full border border-neon/20 px-4 py-3 text-center text-xs uppercase tracking-[0.2em] text-white/70">
+            9 provinces covered
+          </div>
+          <div class="rounded-full border border-neon/20 px-4 py-3 text-center text-xs uppercase tracking-[0.2em] text-white/70">
+            Cold-chain compliant
+          </div>
+          <div class="rounded-full border border-neon/20 px-4 py-3 text-center text-xs uppercase tracking-[0.2em] text-white/70">
+            Dedicated fleet
+          </div>
+          <div class="rounded-full border border-neon/20 px-4 py-3 text-center text-xs uppercase tracking-[0.2em] text-white/70">
+            24/7 monitoring
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16">
+        <div class="grid gap-8 md:grid-cols-2">
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h2 class="text-2xl font-semibold">Live network visibility</h2>
+            <p class="mt-3 text-white/70">
+              Track shipments across linehaul and last-mile with real-time ETAs, temperature logs, and proactive alerts when deviations occur.
+            </p>
+            <div class="mt-6 space-y-3 text-sm text-white/70">
+              <div class="flex items-center justify-between">
+                <span>Johannesburg ? Cape Town</span>
+                <span class="text-neon">On schedule</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Durban ? Pretoria</span>
+                <span class="text-neon">Loaded</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Gqeberha ? Bloemfontein</span>
+                <span class="text-neon">Departing 18:30</span>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+            <h2 class="text-2xl font-semibold">Why teams choose Logistica</h2>
+            <ul class="mt-4 space-y-4 text-white/70">
+              <li class="flex gap-3">
+                <span class="mt-1 h-2 w-2 rounded-full bg-neon"></span>
+                Dedicated account managers with escalation in minutes.
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1 h-2 w-2 rounded-full bg-neon"></span>
+                Verified chain-of-custody at every transfer point.
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-1 h-2 w-2 rounded-full bg-neon"></span>
+                Carbon-aware routing that shortens transit windows.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16">
+        <div class="grid gap-6 md:grid-cols-4">
+          <div class="rounded-2xl border border-neon/20 bg-ink/70 p-6">
+            <h3 class="text-2xl font-semibold text-neon">98.6%</h3>
+            <p class="mt-2 text-xs uppercase tracking-[0.2em] text-white/70">On-time delivery</p>
+          </div>
+          <div class="rounded-2xl border border-neon/20 bg-ink/70 p-6">
+            <h3 class="text-2xl font-semibold text-neon">42 hubs</h3>
+            <p class="mt-2 text-xs uppercase tracking-[0.2em] text-white/70">National coverage</p>
+          </div>
+          <div class="rounded-2xl border border-neon/20 bg-ink/70 p-6">
+            <h3 class="text-2xl font-semibold text-neon">14 min</h3>
+            <p class="mt-2 text-xs uppercase tracking-[0.2em] text-white/70">Avg response</p>
+          </div>
+          <div class="rounded-2xl border border-neon/20 bg-ink/70 p-6">
+            <h3 class="text-2xl font-semibold text-neon">312</h3>
+            <p class="mt-2 text-xs uppercase tracking-[0.2em] text-white/70">Active vehicles</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-20">
+        <div class="rounded-3xl border border-neon/20 bg-ink/70 p-10">
+          <div class="grid gap-8 md:grid-cols-2">
+            <div>
+              <h2 class="text-2xl font-semibold">Your freight partner, end to end.</h2>
+              <p class="mt-4 text-white/70">
+                From procurement to delivery, Logistica manages the complexity of moving goods across South Africa with a single accountable partner.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 text-xs uppercase tracking-[0.2em] text-white/70">
+              <span class="rounded-full border border-neon/20 px-4 py-2">Linehaul freight</span>
+              <span class="rounded-full border border-neon/20 px-4 py-2">Warehousing</span>
+              <span class="rounded-full border border-neon/20 px-4 py-2">Last-mile delivery</span>
+              <span class="rounded-full border border-neon/20 px-4 py-2">Returns management</span>
+              <span class="rounded-full border border-neon/20 px-4 py-2">Cross-border support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-ink/90">
+      <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="text-white">Logistica</p>
+          <p class="mt-1 text-white/60">Precision freight, warehousing, and last-mile delivery.</p>
+        </div>
+        <div class="flex flex-col gap-2 text-xs uppercase tracking-[0.2em]">
+          <a class="hover:text-neon" href="contact.html">Get a quote</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+        </div>
+        <p class="text-xs text-white/40">Concept website designed by SplattWeb</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

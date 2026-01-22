@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logistica | Smart Freight Network</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #050705;
+        --bg-soft: #0b120b;
+        --panel: #101a10;
+        --accent: #42ff55;
+        --accent-soft: rgba(66, 255, 85, 0.18);
+        --text: #f3fff3;
+        --muted: #a7c2a8;
+        --line: rgba(66, 255, 85, 0.2);
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Space Grotesk", "Segoe UI", sans-serif;
+        background: radial-gradient(circle at top, #0f1b10 0%, var(--bg) 55%);
+        color: var(--text);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 28px 20px 90px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        position: sticky;
+        top: 0;
+        padding: 14px 0;
+        background: rgba(5, 7, 5, 0.92);
+        backdrop-filter: blur(10px);
+        z-index: 5;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .logo img {
+        width: 150px;
+        height: auto;
+        display: block;
+      }
+
+      nav {
+        display: flex;
+        gap: 18px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        color: var(--muted);
+      }
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #041005;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 11px;
+        letter-spacing: 1.2px;
+        box-shadow: 0 0 24px var(--accent-soft);
+      }
+
+      .ghost {
+        border: 1px solid var(--line);
+        color: var(--accent);
+        background: transparent;
+        padding: 12px 20px;
+        border-radius: 999px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        font-size: 11px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 28px;
+        align-items: center;
+        margin: 42px 0 24px;
+      }
+
+      .hero h1 {
+        margin: 0 0 12px;
+        font-size: 46px;
+      }
+
+      .hero p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .tag {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: var(--muted);
+      }
+
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: var(--shadow);
+      }
+
+      .panel p {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .dashboard {
+        display: grid;
+        gap: 14px;
+      }
+
+      .dashboard-row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .dashboard-row strong {
+        color: var(--text);
+      }
+
+      .trust-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+        margin: 30px 0 40px;
+      }
+
+      .trust-pill {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 10px 14px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      .route-map {
+        background: linear-gradient(140deg, rgba(66, 255, 85, 0.12), rgba(10, 16, 10, 0.9));
+        border: 1px solid rgba(66, 255, 85, 0.2);
+        border-radius: 20px;
+        padding: 22px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .route-map svg {
+        width: 100%;
+        height: 220px;
+        display: block;
+      }
+
+      .section {
+        margin: 50px 0;
+      }
+
+      .section h2 {
+        margin: 0 0 14px;
+      }
+
+      .section p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 16px;
+      }
+
+      .metric {
+        background: var(--bg-soft);
+        border: 1px solid rgba(66, 255, 85, 0.1);
+        border-radius: 16px;
+        padding: 16px;
+      }
+
+      .metric strong {
+        font-size: 20px;
+        color: var(--accent);
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 18px;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 16px;
+      }
+
+      .timeline-item {
+        display: grid;
+        gap: 6px;
+        background: var(--panel);
+        border: 1px solid rgba(66, 255, 85, 0.15);
+        border-radius: 16px;
+        padding: 18px;
+      }
+
+      .case-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+      }
+
+      .quote {
+        background: var(--panel);
+        border-radius: 18px;
+        padding: 20px;
+        border: 1px solid rgba(66, 255, 85, 0.15);
+      }
+
+      .cta-band {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        align-items: center;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+      }
+
+      form {
+        display: grid;
+        gap: 12px;
+      }
+
+      label {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: var(--muted);
+      }
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(66, 255, 85, 0.2);
+        background: #0a100a;
+        color: var(--text);
+        font-family: "Space Grotesk", "Segoe UI", sans-serif;
+      }
+
+      .footer {
+        border-top: 1px solid rgba(66, 255, 85, 0.12);
+        padding-top: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      @media (max-width: 820px) {
+        nav {
+          display: none;
+        }
+
+        .hero h1 {
+          font-size: 34px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="logo">
+          <img src="logistica-logo.svg" alt="Logistica logo" />
+        </div>
+        <nav>
+          <a href="#network">Network</a>
+          <a href="#services">Services</a>
+          <a href="#control">Control</a>
+          <a href="#case">Case study</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="cta" href="#contact">Start a lane</a>
+      </header>
+
+      <section class="hero" id="network">
+        <div>
+          <span class="tag">Neon green logistics</span>
+          <h1>Logistics engineered for calm, visible growth.</h1>
+          <p>
+            Logistica is a data-forward freight network built for brands that
+            cannot afford missed ETAs. We connect hubs, vehicles, and teams
+            with a single operations layer and proactive communication.
+          </p>
+          <div class="hero-actions">
+            <a class="cta" href="#services">Explore services</a>
+            <a class="ghost" href="#contact">Request a quote</a>
+          </div>
+        </div>
+        <div class="panel dashboard">
+          <strong>Operations control tower</strong>
+          <div class="dashboard-row">
+            <span>Active routes</span>
+            <strong>128</strong>
+          </div>
+          <div class="dashboard-row">
+            <span>Live assets</span>
+            <strong>312</strong>
+          </div>
+          <div class="dashboard-row">
+            <span>Average delay</span>
+            <strong>4 mins</strong>
+          </div>
+          <div class="dashboard-row">
+            <span>Alerts resolved</span>
+            <strong>98%</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="trust-strip">
+        <div class="trust-pill">Serving all 9 provinces</div>
+        <div class="trust-pill">Cold-chain compliant</div>
+        <div class="trust-pill">Dedicated fleet options</div>
+        <div class="trust-pill">24/7 operations desk</div>
+      </div>
+
+      <section class="section">
+        <div class="route-map">
+          <strong>Live network visibility</strong>
+          <svg viewBox="0 0 520 220" aria-hidden="true">
+            <defs>
+              <linearGradient id="lane" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#42ff55" />
+                <stop offset="100%" stop-color="#1a4020" />
+              </linearGradient>
+            </defs>
+            <rect width="520" height="220" fill="none" />
+            <path d="M40 170 C130 90, 210 80, 280 130 C330 165, 410 150, 480 70" fill="none" stroke="url(#lane)" stroke-width="4" stroke-linecap="round" />
+            <circle cx="40" cy="170" r="6" fill="#42ff55" />
+            <circle cx="280" cy="130" r="6" fill="#42ff55" />
+            <circle cx="480" cy="70" r="6" fill="#42ff55" />
+            <text x="26" y="196" fill="#a7c2a8" font-size="12">JHB</text>
+            <text x="260" y="154" fill="#a7c2a8" font-size="12">BLOEM</text>
+            <text x="450" y="96" fill="#a7c2a8" font-size="12">CT</text>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="metrics">
+          <div class="metric">
+            <strong>98.6%</strong>
+            <span>On-time delivery</span>
+          </div>
+          <div class="metric">
+            <strong>42 hubs</strong>
+            <span>National coverage</span>
+          </div>
+          <div class="metric">
+            <strong>14 mins</strong>
+            <span>Average response</span>
+          </div>
+          <div class="metric">
+            <strong>24/7</strong>
+            <span>Live monitoring</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <h2>Freight and fulfillment, built as one system.</h2>
+        <p>
+          We do not bolt on services. We design a single, reliable flow from
+          pickup to depot to last-mile, with the right visibility at each step.
+        </p>
+        <div class="grid">
+          <div class="panel">
+            <strong>Linehaul freight</strong>
+            <p>Multi-stop trunk routes with SLA-backed transit windows.</p>
+          </div>
+          <div class="panel">
+            <strong>Warehouse fulfillment</strong>
+            <p>Pick/pack with inventory parity across every hub.</p>
+          </div>
+          <div class="panel">
+            <strong>Last-mile delivery</strong>
+            <p>Same-day metros plus proof-of-delivery capture.</p>
+          </div>
+          <div class="panel">
+            <strong>Returns management</strong>
+            <p>Automated returns, inspections, and reverse logistics.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="control">
+        <div class="split">
+          <div>
+            <h2>Control every handoff.</h2>
+            <p>
+              Logistica blends GPS routing, depot intelligence, and automated
+              escalations so your operations team never flies blind.
+            </p>
+          </div>
+          <div class="panel">
+            <strong>Compliance focus</strong>
+            <p>
+              Chain-of-custody records, temperature logs, and audit-ready
+              documentation are built into every movement.
+            </p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>Dispatch window locks</strong>
+            <p>Cutoff times enforced with smart route loading.</p>
+          </div>
+          <div class="timeline-item">
+            <strong>Live exception handling</strong>
+            <p>Auto alerts for delays, reroutes, and depot capacity.</p>
+          </div>
+          <div class="timeline-item">
+            <strong>Chain-of-custody audit</strong>
+            <p>Digital handoff signatures at every transfer point.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="case">
+        <h2>Case study: cold-chain retail expansion.</h2>
+        <div class="case-grid">
+          <div class="quote">
+            <strong>Challenge</strong>
+            <p>
+              A grocery brand needed faster coastal replenishment without
+              compromising temperature control or visibility.
+            </p>
+          </div>
+          <div class="quote">
+            <strong>Solution</strong>
+            <p>
+              We deployed a dual-lane route, introduced sealed handoffs, and
+              integrated live ETA reporting for store managers.
+            </p>
+          </div>
+          <div class="quote">
+            <strong>Outcome</strong>
+            <p>
+              32% faster restock cycles, fewer spoilage events, and higher
+              supply confidence across 18 locations.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="panel cta-band">
+          <div>
+            <h2>Ready for a smarter logistics partner?</h2>
+            <p>
+              Share your routes and volumes. We will map a tailored lane plan
+              within 48 hours.
+            </p>
+          </div>
+          <div>
+            <a class="cta" href="preview-logistica-contact.html">Request a quote</a>
+            <a class="ghost" href="preview-logistica.html">View preview</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="contact-grid">
+          <div class="panel">
+            <strong>Operations desk</strong>
+            <p>ops@logistica.africa</p>
+            <p>+27 10 555 1400</p>
+            <p>Johannesburg � Cape Town � Durban</p>
+          </div>
+          <div class="panel">
+            <form>
+              <label>
+                Company name
+                <input type="text" placeholder="Company name" />
+              </label>
+              <label>
+                Monthly volume
+                <select>
+                  <option>0-500 shipments</option>
+                  <option>500-2,000 shipments</option>
+                  <option>2,000+ shipments</option>
+                </select>
+              </label>
+              <label>
+                Primary routes
+                <textarea rows="3" placeholder="Origin ? destination"></textarea>
+              </label>
+              <button class="cta" type="button">Request quote</button>
+            </form>
+          </div>
+          <div class="panel">
+            <strong>Coverage snapshot</strong>
+            <p>42 depots � 312 vehicles � 9 provinces</p>
+            <p>Cross-border support by request.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Logistica � Full website mockup for Splatt-Web portfolio use
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Splatt-Web | Start a Project</title>
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <meta
+      name="description"
+      content="Contact Splatt-Web to start a web project. Fast response, clear milestones, bold builds."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Splatt-Web" />
+    <meta property="og:title" content="Contact Splatt-Web" />
+    <meta
+      property="og:description"
+      content="Start your build with a boutique web studio in South Africa." />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.splattweb.com/contact.html"
+    />
+    
+    <meta
+      property="og:image"
+      content="https://www.splattweb.com/splattweb-share.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Splatt-Web banner" />
+    <meta
+      property="og:image:secure_url"
+      content="https://www.splattweb.com/splattweb-share.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image"
+      content="https://www.splattweb.com/splattweb-logo-square.png"
+    />
+    <meta property="og:image:width" content="1080" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="Splatt-Web logo" />
+    <meta
+      property="og:image:secure_url"
+      content="https://www.splattweb.com/splattweb-logo-square.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact Splatt-Web" />
+    <meta
+      name="twitter:description"
+      content="Start your build with a boutique web studio in South Africa."
+    />
+    <meta name="twitter:image" content="https://www.splattweb.com/splattweb-share.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <img class="brand-logo" src="download.png" alt="Splatt-Web logo" />
+          </span>
+          <div class="brand-text">
+            <span class="brand-name">Splatt-Web</span>
+            <span class="brand-tagline">Web Designed For You</span>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="developer.html">Developer</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+                <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          Menu
+        </button>        <a class="cta-button" href="contact.html">Start a project</a>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile">
+      <div class="container mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="developer.html">Developer</a>
+        <a class="active" href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section contact-page">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact</p>
+            <h2>Let&apos;s build something fierce.</h2>
+            <p>
+              Share your goals, timeline, and vision. We will respond with clear
+              next steps and a project roadmap.
+            </p>
+            <div class="contact-steps">
+              <div>
+                <span class="panel-label">Step 1</span>
+                <p>Click to reveal phone or email.</p>
+              </div>
+              <div>
+                <span class="panel-label">Step 2</span>
+                <p>Tell us what you want to build.</p>
+              </div>
+              <div>
+                <span class="panel-label">Step 3</span>
+                <p>We send a proposal within 48 hours.</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card reveal">
+            <div>
+              <span class="panel-label">Phone</span>
+              <button id="phone-reveal" class="reveal-button" type="button">
+                Tap to reveal
+              </button>
+              <a id="phone-link" class="contact-link" href="#" hidden></a>
+            </div>
+            <div>
+              <span class="panel-label">Email</span>
+              <button id="email-reveal" class="reveal-button" type="button">
+                Tap to reveal
+              </button>
+              <a id="email-link" class="contact-link" href="#" hidden></a>
+            </div>
+            <div class="contact-footer">
+              <span>© <span id="year"></span> Splatt-Web</span>
+              <span class="status">Accepting new work</span>
+            </div>
+          </div>
+          <div class="contact-card reveal">
+            <div>
+              <span class="panel-label">Request a callback</span>
+              <h3>Prefer we reach out?</h3>
+              <p class="muted">
+                Share your email and number. We will contact you directly.
+              </p>
+            </div>
+            <form id="lead-form" class="lead-form">
+              <label>
+                Email address
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Phone number
+                <input type="tel" name="phone" placeholder="07x xxx xxxx" required />
+              </label>
+              <label>
+                Project details
+                <textarea name="details" rows="3" placeholder="What do you want to build?"></textarea>
+              </label>
+              <button class="cta-button" type="submit">Send request</button>
+              <p class="form-note">
+                Submitting opens your email app to send the request.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+

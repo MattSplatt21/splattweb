@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Logistica | Request a Quote</title>
+    <meta
+      name="description"
+      content="Request a logistics quote, speak with the Logistica operations desk, or schedule a consultation."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Logistica" />
+    <meta property="og:title" content="Contact Logistica" />
+    <meta
+      property="og:description"
+      content="Request a quote, schedule a consultation, or get 24/7 support from Logistica."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.splattweb.com/logistica/contact.html" />
+    <meta property="og:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact Logistica" />
+    <meta
+      name="twitter:description"
+      content="Request a quote, schedule a consultation, or get 24/7 support from Logistica."
+    />
+    <meta name="twitter:image" content="https://www.splattweb.com/logistica/assets/logistica-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              neon: {
+                DEFAULT: "#42ff55",
+                soft: "rgba(66, 255, 85, 0.18)",
+              },
+              ink: {
+                DEFAULT: "#050705",
+                soft: "#0b120b",
+              },
+            },
+            boxShadow: {
+              glow: "0 0 30px rgba(66, 255, 85, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="text-white">
+    <header class="sticky top-0 z-50 bg-ink/90 backdrop-blur">
+      <div class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/logistica-logo.svg" alt="Logistica logo" class="h-10" />
+        </a>
+        <nav class="hidden items-center gap-8 text-xs uppercase tracking-[0.2em] text-white/70 md:flex">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            href="contact.html"
+            class="hidden rounded-full bg-neon px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow md:inline-flex"
+            >Get a quote</a
+          >
+          <button
+            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-neon/40 text-neon md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-menu-toggle
+          >
+            <span class="sr-only">Toggle menu</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+              <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-white/10 bg-ink/95 px-6 py-4 md:hidden" data-mobile-menu>
+        <div class="flex flex-col gap-4 text-xs uppercase tracking-[0.2em] text-white/70">
+          <a class="hover:text-neon" href="index.html">Home</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto w-full max-w-6xl px-6 pb-10 pt-16">
+        <div class="fade-up">
+          <p class="inline-flex items-center rounded-full border border-neon/40 px-4 py-2 text-xs uppercase tracking-[0.2em] text-white/70">
+            Contact
+          </p>
+          <h1 class="mt-6 text-4xl font-semibold md:text-5xl">Request a logistics quote.</h1>
+          <p class="mt-4 text-lg text-white/70">
+            Share your lanes, volumes, and delivery windows. Our team responds within one business day.
+          </p>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16">
+        <div class="grid gap-8 md:grid-cols-[1.2fr_1fr]">
+          <form
+            name="logistica-contact"
+            method="POST"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+            class="rounded-3xl border border-neon/20 bg-ink/70 p-8"
+          >
+            <input type="hidden" name="form-name" value="logistica-contact" />
+            <p class="hidden">
+              <label>Don not fill this out: <input name="bot-field" /></label>
+            </p>
+            <div class="grid gap-4 md:grid-cols-2">
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Full name
+                <input
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  type="text"
+                  name="name"
+                  required
+                />
+              </label>
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Company
+                <input
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  type="text"
+                  name="company"
+                  required
+                />
+              </label>
+            </div>
+            <div class="mt-4 grid gap-4 md:grid-cols-2">
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Email
+                <input
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  type="email"
+                  name="email"
+                  required
+                />
+              </label>
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Phone
+                <input
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  type="tel"
+                  name="phone"
+                  required
+                />
+              </label>
+            </div>
+            <div class="mt-4 grid gap-4 md:grid-cols-2">
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Monthly volume
+                <select
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  name="volume"
+                >
+                  <option>0-500 shipments</option>
+                  <option>500-2,000 shipments</option>
+                  <option>2,000+ shipments</option>
+                </select>
+              </label>
+              <label class="text-xs uppercase tracking-[0.2em] text-white/70">
+                Service type
+                <select
+                  class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                  name="service"
+                >
+                  <option>Linehaul freight</option>
+                  <option>Warehousing</option>
+                  <option>Last-mile delivery</option>
+                  <option>Returns management</option>
+                  <option>Cold-chain logistics</option>
+                  <option>Dedicated fleet</option>
+                </select>
+              </label>
+            </div>
+            <label class="mt-4 block text-xs uppercase tracking-[0.2em] text-white/70">
+              Routes and requirements
+              <textarea
+                class="mt-2 w-full rounded-xl border border-neon/20 bg-ink/80 px-4 py-3 text-white"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </label>
+            <button
+              type="submit"
+              class="mt-6 w-full rounded-full bg-neon px-6 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-ink shadow-glow"
+            >
+              Send request
+            </button>
+          </form>
+
+          <div class="space-y-6">
+            <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+              <h2 class="text-xl font-semibold">Operations desk</h2>
+              <p class="mt-3 text-white/70">ops@logistica.africa</p>
+              <p class="text-white/70">+27 10 555 1400</p>
+              <p class="mt-3 text-white/70">24/7 monitoring � Johannesburg HQ</p>
+            </div>
+            <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+              <h2 class="text-xl font-semibold">Regional hubs</h2>
+              <p class="mt-3 text-white/70">Johannesburg � Cape Town � Durban</p>
+              <p class="text-white/70">Pretoria � Gqeberha � Bloemfontein</p>
+              <p class="mt-3 text-white/70">Cross-border support by request.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-20">
+        <div class="rounded-3xl border border-neon/20 bg-ink/70 p-8">
+          <h2 class="text-xl font-semibold">Find us</h2>
+          <div class="mt-4 overflow-hidden rounded-2xl border border-neon/10">
+            <iframe
+              class="map-frame h-64 w-full"
+              title="Logistica HQ location"
+              src="https://maps.google.com/maps?q=Johannesburg%20South%20Africa&t=&z=12&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-ink/90">
+      <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="text-white">Logistica</p>
+          <p class="mt-1 text-white/60">Precision freight, warehousing, and last-mile delivery.</p>
+        </div>
+        <div class="flex flex-col gap-2 text-xs uppercase tracking-[0.2em]">
+          <a class="hover:text-neon" href="contact.html">Get a quote</a>
+          <a class="hover:text-neon" href="services.html">Services</a>
+          <a class="hover:text-neon" href="about.html">About</a>
+        </div>
+        <p class="text-xs text-white/40">Concept website designed by SplattWeb</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
